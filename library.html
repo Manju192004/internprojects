@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+    <title>Document</title>
+</head>
+<body>
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col">
+                <nav>
+                    <ul class="bg-dark text-light">
+                        <li class="list-inline-item p-2 ">Bookshop</li>
+                        <li class="list-inline-item p-2 ">Home</li>
+                        
+                    </ul>
+                </nav>
+
+            </div>
+        </div>
+        <p class="text-dark text-center h6 mt-4 my-4">Welcome to our bookshop!</p>
+        <button type="button" class="btn btn-info text-light" data-toggle="modal" data-target="#myModal">Add a book</button>
+         <div class="modal fade">
+             <div class="modal-dialog modal-lg">
+                <div class="modal-content">
+                     <div class="modal-header">
+                        
+                           <h4 class="modal-title text-center">Add a book</h4>
+                           <button type="button" class="btn-close"  data-dismiss="modal"></button>
+                     </div>
+                <div class="modal-body">
+
+                    <div class="m-3">
+                    <input type="text" class="form-control text-dark" placeholder="author"> 
+                    </div>
+                    <div class="m-3">
+                        <input type="text" class="form-control text-dark" placeholder="Title"> 
+                    </div>
+                    <div class="m-3">
+                        <input type="number" class="form-control text-dark" placeholder="Price"> 
+                    </div>
+
+                 </div>
+                 <div class="modal-footer">
+          <button type="button" class="btn btn-secondary text-dark bg-light"  data-dismiss="modal">Close</button>
+           <button type="button" class="btn btn-success  text-light"  data-dismiss="modal">submit</button>
+        </div>
+                </div>
+            </div>
+         </div>
+        <table class="table table-bordered border-dark  text-center">
+            <thead>
+      <tr>
+        <th>ISBN</th>
+        <th>Author</th>
+        <th>Title</th>
+         <th>Price</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+     <tbody>
+      <tr>
+        <td>1</td>
+        <td>Ezz</td>
+        <td>cleaner python</td>
+          <td>0.0</td>
+          <td>
+              <button class="btn btn-success">Update</button>
+              <button class="btn btn-danger">Delete</button>
+            </td>
+     
+      </tr>
+      <tr>
+        <td>3</td>
+        <td>ahmedd</td>
+        <td>python for beginner</td>
+          <td>12.99</td>
+          <td>
+              <button class="btn btn-success">Update</button>
+              <button class="btn btn-danger">Delete</button>
+            </td>
+     
+      </tr>
+      <tr>
+        <td>4</td>
+        <td>ibrahimo</td>
+        <td>learning</td>
+          <td>3.44</td>
+          <td>
+              <button class="btn btn-success">Update</button>
+              <button class="btn btn-danger">Delete</button>
+            </td>
+     
+      </tr>
+      <tr>
+        <td>5</td>
+        <td>Specific author</td>
+        <td>Awesome title</td>
+          <td>11.0</td>
+          <td>
+              <button class="btn btn-success">Update</button>
+              <button class="btn btn-danger">Delete</button>
+            </td>
+     
+      </tr>
+        </table>
+    </div>
+       
+
+</body>
+</html>

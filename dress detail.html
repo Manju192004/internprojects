@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <title>Document</title>
+    <style>
+      .body{
+        background-color: rgb(207, 184, 156);
+      }
+      .box {
+      border: 2px dashed pink;
+      padding: 50px;
+      text-align: center;
+      background-color: #f8f9fa;
+    }
+    .bk{
+        color: brown;
+    }
+    .b{
+  
+  border-radius: 10px;
+  border: 2px solid brown;
+
+    }
+    .cb{
+      border-radius: 10px;
+  border: 2px solid brown;
+    }
+    .button{
+      background-color:brown;
+    }
+    </style>
+
+</head>
+<body class="body">
+    <div class="container">
+        <div class="row">
+            <div class="col">
+                <nav>
+                    <u1>
+                      <li class="list-inline-item p-1 bk h1 ">Demo store</li>
+                      <li  class="list-inline-item p-1 bk  ">Home</li>
+                      <li  class="list-inline-item p-1 bk ">catalog</li>
+                      <li  class="list-inline-item p-1 bk ">Request a quote page</li>
+                      <li  class="list-inline-item p-1 bk ">Quote history</li>
+                    </u1>
+                </nav>
+                </div>
+                </div>
+                <div class="row">
+                    <div class="col">
+                <img src="../static/dress2.jpeg" class="img my-4 mx-2 b" width="500px" height="700px">
+                <div class="col">
+                  <img src="../static/dress3.jpeg" class=" img my-4 m-4  b" width="120px" height="150px">
+                   <img src="../static/dress1.jpeg" class=" my-4 m-4 b" width="120px" height="150px">
+                    <img src="../static/dress4.jpeg" class="b m-4 " width="120px" height="150px">
+                </div>
+              </div>
+
+                
+                <div class="col">
+                    <div class="text-dark h4 my-4">Contact us</div>
+                
+                <p class="text-secondary">Leave your message and we'll get back to you shortly.</p>
+                <form>
+                    <div class="row">
+                        <div class="col-6">
+                    <label for="First name" class="form-label">First name*</label>
+                    <input type="text" class="form-control w-90 h-90 bg-light" placeholder="Your name">
+                </div>
+                <div class="col-6">
+                    <label for="Last name" class="form-label">Last name*</label>
+                    <input type="text" class="form-control w-90 h-90 bg-light" placeholder="last name">
+               
+                </div> 
+                <div class="row my-4 ">
+                        <div class="col-6">
+                    <label for="Email*" class="form-label">Email*</label>
+                    <input type="text" class="form-control w-90 h-90 bg-light" placeholder="Email">
+                </div>
+                <div class="col-6 ">
+                    <label for="Phone" class="form-label mx-3">Phone</label>
+                    <input type="tel" class="form-control mx-3 w-90 h-90 bg-light" placeholder="phone">
+               
+                </div> 
+                <hr class="m-3">
+                <div class="row my-4 ">
+                    <div class="col-12">
+                    <label for="Message" class="form-label">Message*</label>
+                    
+                     <textarea class="form-control bg-light w-100 m-1" rows="4" placeholder="Message"></textarea>
+                    </div>
+                    </div>
+                    <div class="row">
+                        <div class="col">
+                            <div class="m-2">What are you interested in?</div>
+                            <div class="form-check my-2">
+      <input type="checkbox" class="form-check-input my-2 mx-2 cb " name="Product types">
+      <label class="form-check-label">Product types</label>
+    </div>
+    <div class="form-check my-2">
+      <input type="checkbox" class="form-check-input mx-2 cb" name="Brand">
+      <label class="form-check-label">Brand</label>
+    </div>
+    <div class="form-check my-2">
+      <input type="checkbox" class="form-check-input mx-2 cb" name="Service">
+      <label class="form-check-label">Service</label>
+    </div>
+    <div class="form-check my-2">
+      <input type="checkbox" class="form-check-input mx-2 cb" name="Discount">
+      <label class="form-check-label">Discount</label>
+    </div>
+    <div class="form-check my-2">
+      <input type="checkbox" class="form-check-input mx-2 cb" name="shopping time">
+      <label class="form-check-label">shopping time</label>
+    </div>
+                                </div>
+                                <div class="col">
+                                    <div class="mx-4 my-2">Who do you want to contact?*</div>
+                                    <div class="form-check my-2">
+                                      <input type="checkbox" class=" form-check-input mx-2 cb" name="Web dev">
+                                      <label class="form-check-label ">Web dev</label>
+    </div>
+    <div class="form-check my-2">
+      <input type="checkbox" class="form-check-input mx-2 cb" name="Sale">
+      <label class="form-check-label">Sale</label>
+    </div>
+    <div class="form-check my-2">
+      <input type="checkbox" class="form-check-input mx-2 cb" name="support">
+      <label class="form-check-label">Support</label>
+    </div>
+    </div>
+     <div class="row">
+      <div class="col">
+        <label for="formFile" class="form-label mx-2 my-2">Attachments</label>
+        <div class="col box  mx-3 w-100">
+          <div>Choose file or drag here </div>     
+         <div class="my-2">Supported formats: JPG, JPEG, PNG, GIF, SVG</div>
+      <input type="file" class="form-control">
+      
+        </div>
+        <button class="btn btn-danger text-light mx-3 my-3">Submit</button>
+       
+        
+            </div>
+
+              </div>
+              </div>
+                
+
+
+                    
+                
+            </div>         
+        </div>      
+</form>
+</body>
+</html>
